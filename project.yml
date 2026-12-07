@@ -1,0 +1,41 @@
+name: SteadyStudio
+
+options:
+  bundleIdPrefix: com.steadystudio
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+
+targets:
+  SteadyStudio:
+    type: application
+    platform: iOS
+    sources:
+      - path: SteadyStudio
+    settings:
+      base:
+        INFOPLIST_FILE: SteadyStudio/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.steadystudio.app
+        GENERATE_INFOPLIST_FILE: NO
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+        SWIFT_EMIT_LOC_STRINGS: YES
+        CODE_SIGN_STYLE: Automatic
+
+schemes:
+  SteadyStudio:
+    build:
+      targets:
+        SteadyStudio: all
+    run:
+      config: Debug
+    archive:
+      config: Release

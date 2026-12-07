@@ -1,0 +1,22 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# XcodeGen output (generated from project.yml)
+SteadyStudio.xcodeproj/
+*.xcodeproj
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# Fastlane / signing
+*.ipa
+*.dSYM.zip
